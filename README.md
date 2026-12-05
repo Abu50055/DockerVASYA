@@ -11,4 +11,4 @@ docker compose up -d --build
 Открыть `http://localhost:5000` или выполнить `curl http://localhost:5000`.
 
 ## Скриншот сборки, запуска и проверки
-![Скриншот работы](screen.png)
+![Скриншот работы](screen1.png)
